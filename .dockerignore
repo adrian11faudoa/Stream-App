@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.github
+*.md
+*.log
+.env
+.env.*
+!.env.example
+infrastructure
+docker
+coverage
+.DS_Store
+Thumbs.db
